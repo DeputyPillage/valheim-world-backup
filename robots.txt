@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://deputypillage.github.io/valheim-world-backup/sitemap.xml
